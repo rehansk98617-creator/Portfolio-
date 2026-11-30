@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700&family=Space+Grotesk:wght@400;600;700&display=swap">
+  <link rel="stylesheet" href="styles.css">
+  <title>Rehan Shaikh | Portfolio</title>
+</head>
+<body>
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+    <button id="theme-toggle" type="button" hidden>Switch to light mode</button>
+  </nav>
+  <main>
+    <section id="home">
+      <h1>Hi, I'm Rehan Shaikh.</h1>
+      <p>First-year B.Tech student who enjoys building small web projects and learning how software works.</p>
+      <p>I focus on front-end development: turning ideas into interactive pages that are easy to use. Every project here is a step toward becoming a stronger developer.</p>
+    </section>
+    <section id="about">
+      <h2>About me</h2>
+      <p>I'm a first-year B.Tech student. I like building simple, useful web apps and games with HTML, CSS, and JavaScript, and I'm always keen to learn new tools.</p>
+      <p><strong>Skills:</strong> HTML5, CSS3 (layouts, responsive design, theming), JavaScript (DOM manipulation, events, basic logic), Git basics, and problem solving in C.</p>
+      <p><strong>Currently learning:</strong> responsive design patterns, JavaScript data structures, and how to publish projects online.</p>
+      <p><strong>Goals:</strong> build a complete project from idea to deployment, contribute to open-source work, and grow into a full-stack developer.</p>
+    </section>
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="project-card">
+          <svg viewBox="0 0 1280 800" role="img" aria-label="Tic-Tac-Toe game illustration">
+            <rect width="1280" height="800" fill="#1a2533"/>
+            <g stroke="#e4bd80" stroke-width="14" stroke-linecap="round">
+              <line x1="500" y1="180" x2="500" y2="620"/>
+              <line x1="780" y1="180" x2="780" y2="620"/>
+              <line x1="340" y1="350" x2="940" y2="350"/>
+              <line x1="340" y1="450" x2="940" y2="450"/>
+            </g>
+            <g fill="none" stroke-width="16" stroke-linecap="round">
+              <circle cx="390" cy="265" r="50" stroke="#f0f4f6"/>
+              <line x1="580" y1="215" x2="700" y2="335" stroke="#bd9a63"/>
+              <line x1="700" y1="215" x2="580" y2="335" stroke="#bd9a63"/>
+              <circle cx="860" cy="545" r="50" stroke="#f0f4f6"/>
+            </g>
+          </svg>
+          <h3>Tic-Tac-Toe</h3>
+          <p>A two-player browser game with turn tracking, win and draw detection, and a reset button.</p>
+          <p><strong>Features:</strong> alternating X and O turns, a status message showing whose turn it is, detection of all eight winning lines, a draw message when the board fills, and a reset button.</p>
+          <p><strong>What I learned:</strong> arrays for game state, event handling for clicks, and writing clear win-checking logic.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="project-card">
+          <svg viewBox="0 0 1280 800" role="img" aria-label="Expense tracker illustration">
+            <rect width="1280" height="800" fill="#1a2533"/>
+            <rect x="240" y="150" width="800" height="500" fill="#0e1218" stroke="#363e49" stroke-width="4"/>
+            <g fill="#bd9a63">
+              <rect x="300" y="520" width="90" height="90"/>
+              <rect x="430" y="440" width="90" height="170"/>
+              <rect x="560" y="360" width="90" height="250"/>
+              <rect x="690" y="290" width="90" height="320"/>
+              <rect x="820" y="390" width="90" height="220"/>
+            </g>
+            <line x1="270" y1="610" x2="1010" y2="610" stroke="#778391" stroke-width="4"/>
+            <text x="640" y="220" fill="#f0f4f6" font-family="system-ui, sans-serif" font-size="48" font-weight="700" text-anchor="middle">Monthly spending</text>
+          </svg>
+          <h3>Expense Tracker</h3>
+          <p>Add daily expenses with a category and amount, see the running total, and view a simple breakdown by category.</p>
+          <p><strong>Features:</strong> add and delete entries, a live total, category totals, and input validation so amounts must be positive numbers.</p>
+          <p><strong>What I learned:</strong> working with arrays of objects, calculating totals with reduce, and rendering lists from data.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+        <article class="project-card">
+          <svg viewBox="0 0 1280 800" role="img" aria-label="Quiz app illustration">
+            <rect width="1280" height="800" fill="#1a2533"/>
+            <rect x="260" y="180" width="760" height="440" fill="#0e1218" stroke="#e4bd80" stroke-width="6"/>
+            <text x="640" y="290" fill="#f0f4f6" font-family="system-ui, sans-serif" font-size="56" font-weight="700" text-anchor="middle">Q1. What is 7 × 8?</text>
+            <g font-family="system-ui, sans-serif" font-size="36" font-weight="650" text-anchor="middle">
+              <rect x="320" y="350" width="260" height="70" fill="#161b22" stroke="#778391" stroke-width="3"/>
+              <text x="450" y="397" fill="#b8c0cb">54</text>
+              <rect x="700" y="350" width="260" height="70" fill="#365887"/>
+              <text x="830" y="397" fill="#ffffff">56</text>
+              <rect x="320" y="450" width="260" height="70" fill="#161b22" stroke="#778391" stroke-width="3"/>
+              <text x="450" y="497" fill="#b8c0cb">48</text>
+              <rect x="700" y="450" width="260" height="70" fill="#161b22" stroke="#778391" stroke-width="3"/>
+              <text x="830" y="497" fill="#b8c0cb">64</text>
+            </g>
+          </svg>
+          <h3>Quiz App</h3>
+          <p>A multiple-choice quiz with instant right-or-wrong feedback, a score at the end, and a restart option.</p>
+          <p><strong>Features:</strong> questions stored in an array, one question shown at a time, colour-coded answer feedback, a final score screen, and a restart button.</p>
+          <p><strong>What I learned:</strong> moving between states in JavaScript, updating the page without reloading, and structuring data for reuse.</p>
+          <p class="tags">HTML · CSS · JavaScript</p>
+        </article>
+      </div>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Send a message or ask about a project. The form checks that your name, email, and message are filled in correctly before you submit.</p>
+      <form id="contact-form">
+        <label for="name">Name</label>
+        <input id="name" name="name" autocomplete="name" required>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" autocomplete="email" required>
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="4" required></textarea>
+        <button type="submit">Check message</button>
+        <p id="status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
